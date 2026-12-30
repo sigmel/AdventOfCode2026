@@ -11,7 +11,7 @@ for i in ints:
         nums[i] = 1
 
 # sort the dictionary by the frequency
-nums = dict(sorted(nums.items(), key=lambda i:i[1], reverse=True))
+nums = dict(sorted(nums.items(), key=lambda i:i[1]))
 
 # now get the top three and multiply them
 sum = 1
